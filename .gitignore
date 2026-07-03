@@ -1,0 +1,96 @@
+# 仿真与构建产物
+build/
+sim/
+*.vvp
+*.vcd
+*.fst
+*.lxt
+*.lxt2
+*.ghw
+*.wlf
+*.log
+*.jou
+*.pb
+transcript
+work/
+work-obj*/
+
+# Verilog/SystemVerilog 工具中间文件
+*.o
+*.so
+*.dll
+*.d
+*.cf
+*.key
+*.history
+
+# 综合、布局布线和 FPGA 工程产物
+*.bit
+*.bin
+*.mcs
+*.ltx
+*.rpt
+*.dcp
+*.edf
+*.edn
+*.ngc
+*.ngd
+*.ncd
+*.pcf
+*.syr
+*.xrpt
+*.xmsgs
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.gen/
+.Xil/
+
+# Vivado 临时文件
+*.xpr.backup
+*.str
+*.xci.bak
+*.xml.bak
+vivado*.backup*
+vivado*.zip
+
+# 软件编译产物
+*.elf
+*.axf
+*.hex
+*.map
+*.lst
+*.obj
+*.a
+*.lib
+*.exe
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 编辑器和系统文件
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+Thumbs.db
+Desktop.ini
+
+# 本地大型工具包
+oss-cad-suite/
+
+# 压缩包和临时备份
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.bak
+*.tmp
